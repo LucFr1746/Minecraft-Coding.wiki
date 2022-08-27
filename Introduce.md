@@ -11,6 +11,15 @@
 * Minecraft is a base game in which you can only find limited items, blocks, and mobs. So if you want to have more items, blocks, and mobs customized to your style, you need to code and add them to the game. Especially you can change almost the entire game including its play style just with mods in your single-player world or mods and plugins in your multi-player server.
 * If you haven’t played Minecraft yet. You must try it now and come back to this tutorial later!
 
+**Why is coding Minecraft?**
+* Minecraft is a base game in which you can only find limited items, blocks, and mobs. So if you want to have more items, blocks, and mobs customized to your style, you need to code and add them to the game. Especially you can change almost the entire game including its play style just with mods in your single-player world or mods and plugins in your multi-player server.
+* If you haven’t played Minecraft yet. You must try it now and come back to this tutorial later!
+**Why is coding Minecraft?**
+* Minecraft is a base game in which you can only find limited items, blocks, and mobs. So if you want to have more items, blocks, and mobs customized to your style, you need to code and add them to the game. Especially you can change almost the entire game including its play style just with mods in your single-player world or mods and plugins in your multi-player server.
+* If you haven’t played Minecraft yet. You must try it now and come back to this tutorial later!
+**Why is coding Minecraft?**
+* Minecraft is a base game in which you can only find limited items, blocks, and mobs. So if you want to have more items, blocks, and mobs customized to your style, you need to code and add them to the game. Especially you can change almost the entire game including its play style just with mods in your single-player world or mods and plugins in your multi-player server.
+* If you haven’t played Minecraft yet. You must try it now and come back to this tutorial later!
 **What needs to be prepared?**
 * Minecraft launcher, if you want to crack, [click here!](https://tlauncher.org/en/) If you want to buy Minecraft, [click here!](https://www.minecraft.net/fr-fr/store/minecraft-java-bedrock-edition-pc) or [click here!](https://accminecraft.net/shop-mua-acc-minecraft-ban-quyen) for a cheaper premium account. (Have been verified by me!)
 * A Java or Koltin IDE (Coding language, where you going to write code). Eclipse or IntelliJ IDEA Community are recommended. How to set up: ([Eclipse](https://www.youtube.com/watch?v=IU7qlx2PbDY)), ([IntelliJ IDEA](https://www.youtube.com/watch?v=5DBJcz0ceaw)).
