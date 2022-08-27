@@ -1,7 +1,7 @@
 # 📜 Wiki Navigation
 ***
 # [🌟 First look](https://github.com/LucFr1746/Minecraft-Coding/wiki)
-* [What is Minecraft?]()
+* [What is Minecraft?](https://github.com/LucFr1746/Minecraft-Coding/wiki/?plain=1)
 * [What is coding?]()
 * [What is program language?]()
 * [Why is coding Minecraft?]()
