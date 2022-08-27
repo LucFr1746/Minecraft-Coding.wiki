@@ -1,12 +1,12 @@
 # 📜 Wiki Navigation
 ***
-# [🌟 First look](https://github.com/LucFr1746/Minecraft-Coding/wiki)
-* [What is Minecraft?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Introduce)
-* [What is coding?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Introduce)
-* [What is program language?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Introduce)
-* [Why is coding Minecraft?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Introduce)
-* [What needs to be prepared?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Introduce)
-* [What needs to do while coding?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Introduce)
+# [🌟 First look](https://github.com/LucFr1746/Minecraft-Coding/wiki/Introduce)
+* [What is Minecraft?]
+* [What is coding?]
+* [What is program language?]
+* [Why is coding Minecraft?]
+* [What needs to be prepared?]
+* [What needs to do while coding?]
 # 📖 Configuration
 * [🔧 Config (config.yml)](https://github.com/LucFr3/Wardrobe/wiki/Documentation-config.yml)
 * [💬 Messages (lang.yml)](https://github.com/LucFr3/Wardrobe/wiki/Documentation-lang.yml)
