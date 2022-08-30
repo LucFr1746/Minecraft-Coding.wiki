@@ -8,5 +8,8 @@
 * ❓ What needs to be prepared?
 * ❓ What needs to do while coding?
 # 📖 Tutorials
-[ASDASD](https://i.imgur.com/r1KwPXX.mp4)
+* Plugin setup
+  * [Eclipse](https://github.com/LucFr1746/Minecraft-Coding/wiki/Eclipse)
+  * [IntelliJ](https://github.com/LucFr1746/Minecraft-Coding/wiki/IntelliJ)
+* 
 # 📃 Other Info
