@@ -16,3 +16,4 @@ Download needed things:
 * [Spigot Library API](https://getbukkit.org/download/spigot) (Select and download the version of the spigot server you want to open.)
   *  [Paper MC](https://papermc.io/downloads) (For a better performance Minecraft server. Recommended.)
 ## Step 2:
+![Eclipse Create Project](https://i.imgur.com/nCgzkAI.gif)
