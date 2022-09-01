@@ -43,6 +43,6 @@ Add **Java Plugin extends**
 
 ![Plugin extends](https://i.imgur.com/MZmJrfY.png)
 
-Following this and make sure you are importing the class by moving the cursor to the error text, waiting for the quick fixes to pop in, and choosing **Import the class.**
+Following this and make sure you are importing the class by moving the cursor to the error text, waiting for the quick fixes to pop in, and choosing **Import the class.** It might name **"org.bukkit.plugin.java.JavaPlugin"**.
 
 And now you are basically done with the first setup of your eclipse to code a plugin on.
