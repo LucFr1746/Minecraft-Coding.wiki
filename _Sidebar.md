@@ -12,4 +12,4 @@
   * [Eclipse](https://github.com/LucFr1746/Minecraft-Coding/wiki/Eclipse-Setup)
   * [IntelliJ](https://github.com/LucFr1746/Minecraft-Coding/wiki/IntelliJ-IDEA-Setup)
 # 📃 Other Info
-* Plans
+* [Plans](https://github.com/LucFr1746/Minecraft-Coding/wiki/Plans)
