@@ -3,32 +3,32 @@
 ****
 
 ### October 2022
-* Week 1:
+* **Week 1:**
   * Entrance interview all members and publish the result.
   * Get to know the club members and disseminate club rules.
   * State the purpose and development direction of the club.
   * Get everything ready for the club.
-* Week 2:
+* **Week 2:**
   * Set up a workspace, coding programs, and create debug Minecraft Server.
   * Introduce and familiarize yourself with basic programming from scratch.
-* Week 3-4:
+* **Week 3-4:**
   * Raise awareness about games and copyrighted software.
   * Learn basic Java language and basic functions.
   * Division of work, roles in the club based on the work done in the month.
   * Organize activities and Giveaways Minecraft premium account.
   * Summarizing the month, honoring and awarding excellent individuals.
 ### November 2022
-* Week 1:
+* **Week 1:**
   * Minecraft Introduction and set up a Minecraft workspace.
   * Object-oriented programming introduction.
   * Learning about Minecraft Coding from basic to advanced.
   * Coding the first plugin.
-* Week 2-3:
+* **Week 2-3:**
   * Simple command -> Listener -> Inventory -> Entity -> Database introduction.
   * Give ideas, vote for the best idea, and code.
   * Discuss problems and carry on ideas.
   * Build by bit a Minecraft Server, where players can creatively build a beautiful world.
-* Week 4:
+* **Week 4:**
   * Games and Coding challenge.
   * Giveaways Minecraft premium account.
   * Summarizing the month, honoring and awarding excellent individuals.
