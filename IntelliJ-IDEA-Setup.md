@@ -36,7 +36,7 @@ Set up new project detail.
 <div align="left">
 <img src="https://i.imgur.com/nuiO7EC.png"></img>
 </div>
-Choose your minecraft version you want to code.
+Choose the Minecraft version you want to code.
 <div align="left">
 <img src="https://i.imgur.com/YOzu6qO.png"></img>
 </div>
@@ -44,3 +44,32 @@ Choose the location where your project going to save and you are good to go here
 <div align="left">
 <img src="https://i.imgur.com/YOzu6qO.png"></img>
 </div>
+
+## Step 5:
+Set up the build artifact.
+  * Pressing **Crtl + Alt + Shift + S** or **File ➜ Project Structure**.
+  * The menu will pop in and you need to go to the **Artifacts** section ➜ **Add** ➜ **Jar** ➜ **From modules with dependencies** and click **Ok**.
+<div align="left">
+<img src="https://i.imgur.com/QowH1RN.png"></img>
+<img src="https://i.imgur.com/sNXjWDO.png"></img>
+</div>
+
+  * In the **Output directory**, you going to choose the location where the jar file will export and check **Include in project build** and click **Apply**.
+
+<div align="left">
+<img src="https://i.imgur.com/ZuPn4p8.png"></img>
+</div>
+
+  * Build the artifact by **Build** ➜ **Build artifacts...**
+<div align="left">
+<img src="https://i.imgur.com/Nl9cgi8.png"></img>
+</div> 
+
+  * Or you can change the hotkey by following this or pressing the hammer button here.
+
+<div align="left">
+<img src="https://i.imgur.com/dBiGqhC.png"></img>
+<img src="https://i.imgur.com/fLLmj3E.png"></img>
+</div>
+
+And now you are basically done with the first setup of your IntelliJ IDEA to code a plugin on.
