@@ -24,7 +24,7 @@
   * Learning about Minecraft Coding from basic to advanced.
   * Coding the first plugin.
 * **Week 2-3:**
-  * Simple command -> Listener -> Inventory -> Entity -> Database introduction.
+  * Simple command ➜ Listener ➜ Inventory ➜ Custom items ➜ Custom Inventory ➜ Custom Listener ➜ Entity ➜ Database introduction.
   * Give ideas, vote for the best idea, and code.
   * Discuss problems and carry on ideas.
   * Build by bit a Minecraft Server, where players can creatively build a beautiful world.
