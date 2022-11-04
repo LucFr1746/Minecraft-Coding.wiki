@@ -2,7 +2,7 @@
 
 ****
 
-### October 2022
+### November 2022
 * **Week 1:**
   * Entrance interview all members and publish the result.
   * Get to know the club members and disseminate club rules.
@@ -17,7 +17,7 @@
   * Division of work, roles in the club based on the work done in the month.
   * Organize activities and Giveaways Minecraft premium account.
   * Summarizing the month, honoring and awarding excellent individuals.
-### November 2022
+### September 2022
 * **Week 1:**
   * Minecraft Introduction and set up a Minecraft workspace.
   * Object-oriented programming introduction.
