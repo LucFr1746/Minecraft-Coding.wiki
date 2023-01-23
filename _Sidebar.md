@@ -14,7 +14,7 @@
     * [Setting up Skript](https://github.com/LucFr1746/Minecraft-Coding/wiki/Setting-up-Skript)
     * [How to make a Script?](https://github.com/LucFr1746/Minecraft-Coding/wiki/How-to-make-a-Script%3F)
     * [How to load a Script?](https://github.com/LucFr1746/Minecraft-Coding/wiki/How-to-load-a-Script%3F)
-    * [Core Concepts of Skript](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#core-concepts-of-skript)
+    * [Core Concepts of Skript](https://github.com/LucFr1746/Minecraft-Coding/wiki/Core-Concepts-of-Skript)
       * [Events](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#events)
       * [Conditionals](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#conditionals)
       * [Commands](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#commands)
