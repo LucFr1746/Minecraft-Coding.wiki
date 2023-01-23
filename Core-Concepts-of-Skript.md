@@ -109,7 +109,7 @@ The /clear command is so that you can easily delete the sphere that you made. Al
 
 The parts of code with the curly brackets { } are called variables. You will learn about them in the next section.
 
-# While Loops
+### While Loops
 While loops are loops that run the code as long as a specified condition is positive:
 
 ``` python
