@@ -11,7 +11,7 @@
 ### Skript coding
   * Getting Started with Skript
     * [What is Skript?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Skript-Introduce)
-    * [Setting up Skript](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#setting-up-skript)
+    * [Setting up Skript](https://github.com/LucFr1746/Minecraft-Coding/wiki/Setting-up-Skript)
     * [How to make a Script?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#how-to-make-a-script)
     * [How to load a Script?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#how-to-load-a-script)
     * [Core Concepts of Skript](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#core-concepts-of-skript)
