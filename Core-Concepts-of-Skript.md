@@ -64,7 +64,7 @@ In this script, the player must right-click on a sign with the first line of "[S
 You can create commands with ease in Skript. Check out this tutorial: https://skripthub.net/tutorials/10
 We will use some commands in the next examples.
 
-### Loops
+## Loops
 
 Loops can be used to complete repetitive tasks that would otherwise be much more complicated. For example, if you wanted to see if there was a chest near you, you would need to check every block in a certain distance to see if it was a chest. This can be done easily using a loop:
 
@@ -109,7 +109,7 @@ The /clear command is so that you can easily delete the sphere that you made. Al
 
 The parts of code with the curly brackets { } are called variables. You will learn about them in the next section.
 
-While Loops
+# While Loops
 While loops are loops that run the code as long as a specified condition is positive:
 
 ``` python
