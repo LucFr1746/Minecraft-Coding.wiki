@@ -26,7 +26,7 @@
       * [Creating a Function](https://github.com/LucFr1746/Minecraft-Coding/wiki/Creating-a-Function)
       * [Calling a Function](https://github.com/LucFr1746/Minecraft-Coding/wiki/Calling-a-Function)
       * [Example Functions](https://github.com/LucFr1746/Minecraft-Coding/wiki/Example-Functions)
-    * [Addons](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#addons)
+    * [Addons](https://github.com/LucFr1746/Minecraft-Coding/wiki/Addons)
     * [Where to find documentation/resources](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#where-to-find-documentationresources)
 ### Project setup
   * [Eclipse](https://github.com/LucFr1746/Minecraft-Coding/wiki/Eclipse-Setup)
