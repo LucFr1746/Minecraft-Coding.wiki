@@ -1,4 +1,3 @@
-## Setting up Skript:
 1. After setting up your base server, download the correct version of Skript from one of the sources below:
    * **Minecraft 1.9.4 to 1.14.x**: bensku's fork, 2.4x versions: https://github.com/SkriptLang/Skript/releases
 
