@@ -9,12 +9,12 @@
 * ❓ What needs to do while coding?
 # 📖 Tutorials
 ### Skript coding
-  * What is Skript?
-  * Setting up Skript
-  * How to make a Script?
-  * How to load a Script?
-  * Core Concepts of Skript
-  * Others
+  * [What is Skript?]()
+  * [Setting up Skript](https://github.com/LucFr1746/Minecraft-Coding/wiki/Setting-up-Skript)
+  * [How to make a Script?]()
+  * [How to load a Script?]()
+  * [Core Concepts of Skript]()
+  * [Others]()
 ### Project setup
   * [Eclipse](https://github.com/LucFr1746/Minecraft-Coding/wiki/Eclipse-Setup)
   * [IntelliJ](https://github.com/LucFr1746/Minecraft-Coding/wiki/IntelliJ-IDEA-Setup)
