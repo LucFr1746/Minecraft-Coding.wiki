@@ -21,6 +21,8 @@
       * [Loops](https://github.com/LucFr1746/Minecraft-Coding/wiki/Core-Concepts-of-Skript#loops)
         * [While loops](https://github.com/LucFr1746/Minecraft-Coding/wiki/Core-Concepts-of-Skript#while-loops)
       * [Variables](https://github.com/LucFr1746/Minecraft-Coding/wiki/Core-Concepts-of-Skript#variables)
+    * Functions
+      * [What are Functions?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Functions-Introduce)
     * [Functions](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#functions)
     * [Addons](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#addons)
     * [Where to find documentation/resources](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started-with-Skript#where-to-find-documentationresources)
