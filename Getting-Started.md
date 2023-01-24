@@ -45,4 +45,15 @@ pause
 Updating Paper is simple! See our [Update Tutorial](https://docs.papermc.io/paper/updating) for more information.
 
 ## Full tutorial
-Download Java 8 or above [Check Requirements](asd) [Java 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) -> Download paper.jar from [this](https://papermc.io/downloads) then you will get a jar similar with this ```paper-1.19.3-383``` -> then
+1. Download Java 8 or above [Check Requirements](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started#requirements), [Java 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) and install it.
+2. Download paper.jar from [this](https://papermc.io/downloads) then you will get a jar similar with this ```paper-1.19.3-383```, then rename that file to ```paper``` and put it into an new empty folder.
+3. Create a text file ```.txt``` and paste this code into it.
+```
+@echo off
+java -Xms1G -Xmx1G -jar paper.jar -nogui
+pause
+```
+4. Choose File ➜ Save as ➜ name that to ```Run.bat``` and as ```Save as type``` choose all files ➜ Click ```Save``` or ```enter```
+5. Click the file named ```Run.bat``` then wait until an accept ```Eula``` pop up
+6. Press any button and go to ``eula``` file, change ```eula=false``` to ```eula=true```
+7. Run you server by clicking the file named ```Run.bat``` and you good to go.
