@@ -8,6 +8,8 @@
 * ❓ What needs to be prepared?
 * ❓ What needs to do while coding?
 # 📖 Tutorials
+### Minecraft server setup
+  * 
 ### Skript coding
   * Getting Started with Skript
     * [What is Skript?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Skript-Introduce)
