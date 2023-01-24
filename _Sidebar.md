@@ -11,7 +11,7 @@
 ### Minecraft Server setup
   * Paper Server
     * [About Paper MC](https://github.com/LucFr1746/Minecraft-Coding/wiki/About-Parper-MC)
-    * 
+    * [Getting Started](https://github.com/LucFr1746/Minecraft-Coding/wiki/Getting-Started)
 ### Skript coding
   * Getting Started with Skript
     * [What is Skript?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Skript-Introduce)
