@@ -55,5 +55,5 @@ pause
 ```
 4. Choose File ➜ Save as ➜ name that to ```Run.bat``` and as ```Save as type``` choose all files ➜ Click ```Save``` or ```enter```
 5. Click the file named ```Run.bat``` then wait until an accept ```Eula``` pop up
-6. Press any button and go to ``eula``` file, change ```eula=false``` to ```eula=true```
-7. Run you server by clicking the file named ```Run.bat``` and you good to go.
+6. Press any button and go to 1``eula``` file, change ```eula=false``` to ```eula=true```
+7. Run your server by clicking the file named ```Run.bat``` and you are good to go.
