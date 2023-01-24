@@ -9,7 +9,9 @@
 * ❓ What needs to do while coding?
 # 📖 Tutorials
 ### Minecraft Server setup
-  * 
+  * Paper Server
+    * [About Paper MC](https://github.com/LucFr1746/Minecraft-Coding/wiki/About-Parper-MC)
+    * 
 ### Skript coding
   * Getting Started with Skript
     * [What is Skript?](https://github.com/LucFr1746/Minecraft-Coding/wiki/Skript-Introduce)
