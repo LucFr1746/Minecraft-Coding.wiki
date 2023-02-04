@@ -56,7 +56,7 @@ pause
 4. Choose File ➜ Save as ➜ name that to ```Run.bat``` and as ```Save as type``` choose all files ➜ Click ```Save``` or ```enter```.
 5. Click the file named ```Run.bat``` then wait until an accept ```Eula``` pop up.
 6. Press any button and go to ```eula``` file, change ```eula=false``` to ```eula=true```.
-7. Open ```server.properties```, change ```online-mode``` to ```false`` then save and close it.
+7. Open ```server.properties```, change ```online-mode``` to ```false``` then save and close it.
 8. Run your server by clicking the file named ```Run.bat```.
 9. Open Minecraft and choose ```1.19.3``` or ```lastest release``` and click ```PLAY```.
 10. When you are on the Minecraft screen, click ```Multiplayer``` or ```Chơi mạng```.
